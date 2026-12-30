@@ -339,8 +339,8 @@ static NSString *const WBBookmarkType = @"WBBookmarkPboardType";
 - (BOOL)validateMenuItem:(NSMenuItem *)item {
     if ([NSApp modalWindow]) return NO;
     SEL action = [item action];
-    if (action == @selector(removeItem:) || action == @selector(delete:) || action == @selector(copy:)
-        || action == @selector(expandSelection:) || action == @selector(contractSelection:))
+    if (sel_isEqual(action, @selector(removeItem:)) || sel_isEqual(action, @selector(delete:)) || sel_isEqual(action, @selector(copy:))
+        || sel_isEqual(action, @selector(expandSelection:)) || sel_isEqual(action, @selector(contractSelection:)))
         return [outlineView numberOfSelectedRows] > 0;
     return YES;
 }

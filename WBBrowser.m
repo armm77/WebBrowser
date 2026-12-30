@@ -232,13 +232,14 @@ static NSMutableArray *WBBrowsers;
 }
 
 - (BOOL)control:(NSControl *)control textView:(NSTextView *)text doCommandBySelector:(SEL)command {
-    if (command == @selector(cancelOperation:)) {
+    // GNUstep gives Escape the name of the other one.
+    if (sel_isEqual(command, @selector(cancelOperation:)) || sel_isEqual(command, @selector(complete:))) {
         [window makeFirstResponder:[_page view]];
         [self _update];
         return YES;
     }
     // What was just erased is not put again.
-    _deleting = command == @selector(deleteBackward:) || command == @selector(deleteForward:);
+    _deleting = sel_isEqual(command, @selector(deleteBackward:)) || sel_isEqual(command, @selector(deleteForward:));
     return NO;
 }
 
@@ -351,11 +352,11 @@ static NSMutableArray *WBBrowsers;
 - (BOOL)validateMenuItem:(NSMenuItem *)item {
     if ([NSApp modalWindow]) return NO;
     SEL action = [item action];
-    if (action == @selector(goBack:)) return [_page canGoBack];
-    if (action == @selector(goForth:)) return [_page canGoForward];
-    if (action == @selector(addToBookmarks:)) return [self _hasAddress];
-    if (action == @selector(stopLoad:)) return [_page isLoading];
-    if (action == @selector(selectNextPage:) || action == @selector(selectPreviousPage:)) return [_pages count] > 1;
+    if (sel_isEqual(action, @selector(goBack:))) return [_page canGoBack];
+    if (sel_isEqual(action, @selector(goForth:))) return [_page canGoForward];
+    if (sel_isEqual(action, @selector(addToBookmarks:))) return [self _hasAddress];
+    if (sel_isEqual(action, @selector(stopLoad:))) return [_page isLoading];
+    if (sel_isEqual(action, @selector(selectNextPage:)) || sel_isEqual(action, @selector(selectPreviousPage:))) return [_pages count] > 1;
     return YES;
 }
 
