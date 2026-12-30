@@ -1,0 +1,20 @@
+{
+    "## Comment" = "Do NOT change this file, Designer maintains it";
+    FirstResponder = {
+	Actions = (
+	);
+	Super = NSObject;
+    };
+    WBPreferences = {
+	Actions = (
+	    "showPane:",
+	    "restoreDefaults:"
+	);
+	Outlets = (
+	    window,
+	    paneMatrix,
+	    box
+	);
+	Super = NSObject;
+    };
+}

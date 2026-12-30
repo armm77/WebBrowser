@@ -1,0 +1,17 @@
+{
+    ApplicationName = "WebBrowser";
+    ApplicationDescription = "Shows the pages of the web";
+    ApplicationRelease = "0.1";
+    ApplicationIcon = "WebBrowser.tiff";
+    NSIcon = "WebBrowser.tiff";
+    Authors = ("Andres Morales");
+    Copyright = "Copyright (C) 2026 Andres Morales";
+    CopyrightDescription = "Released under the BSD 2-Clause License";
+    NSPrincipalClass = WBApplication;
+    NSTypes = (
+        { NSIcon = "URL_Doc.tiff"; NSName = "Web Page"; NSUnixExtensions = (html, htm, xhtml, shtml); }
+    );
+    CFBundleURLTypes = (
+        { CFBundleURLName = "Web Page"; CFBundleURLSchemes = (http, https); }
+    );
+}

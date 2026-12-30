@@ -1,0 +1,23 @@
+{
+    "## Comment" = "Do NOT change this file, Designer maintains it";
+    FirstResponder = {
+	Actions = (
+	);
+	Super = NSObject;
+    };
+    WBFindController = {
+	Actions = (
+	    "showFindPanel:",
+	    "findNext:",
+	    "findPrevious:",
+	    "findAndClose:",
+	    "enterSelection:"
+	);
+	Outlets = (
+	    findPanel,
+	    searchField,
+	    ignoreCaseButton
+	);
+	Super = NSObject;
+    };
+}

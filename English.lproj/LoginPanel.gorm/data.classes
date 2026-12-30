@@ -1,0 +1,21 @@
+{
+    "## Comment" = "Do NOT change this file, Designer maintains it";
+    FirstResponder = {
+	Actions = (
+	);
+	Super = NSObject;
+    };
+    WBLoginPanel = {
+	Actions = (
+	    "ok:",
+	    "cancel:"
+	);
+	Outlets = (
+	    titleField,
+	    promptField,
+	    loginField,
+	    passwordField
+	);
+	Super = NSObject;
+    };
+}

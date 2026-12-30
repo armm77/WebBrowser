@@ -1,0 +1,83 @@
+{
+    "## Comment" = "Do NOT change this file, Designer maintains it";
+    FirstResponder = {
+	Actions = (
+	    "newPage:",
+	    "reload:",
+	    "stopLoad:",
+	    "saveSourceTo:",
+	    "closePage:",
+	    "goBack:",
+	    "goForth:",
+	    "goHome:",
+	    "selectNextPage:",
+	    "selectPreviousPage:",
+	    "addToBookmarks:",
+	    "insertItem:",
+	    "removeItem:",
+	    "expandSelection:",
+	    "contractSelection:",
+	    "expandAll:",
+	    "contractAll:",
+	    "checkUnderSelection:",
+	    "markAsReadUnderSelection:",
+	    "markAsAliveUnderSelection:",
+	    "deleteDeadUnderSelection:",
+	    "undo:",
+	    "redo:",
+	    "cut:",
+	    "copy:",
+	    "paste:",
+	    "delete:",
+	    "selectAll:",
+	    "jumpToSelection:",
+	    "makeLarger:",
+	    "makeSmaller:",
+	    "makeNormalSize:",
+	    "viewSource:",
+	    "arrangeInFront:",
+	    "performMiniaturize:",
+	    "performClose:",
+	    "printDocument:"
+	);
+	Outlets = (
+	);
+	Super = NSObject;
+    };
+    WBController = {
+	Actions = (
+	    "showInfoPanel:",
+	    "showPreferencesPanel:",
+	    "openHelpBrowser:",
+	    "newWindow:",
+	    "newPrivateWindow:",
+	    "openURLPanel:",
+	    "openFilePanel:",
+	    "openSelectedURL:",
+	    "showSearchPanel:",
+	    "newSearchPanel:",
+	    "showHistoryByDay:",
+	    "showHistoryBySite:",
+	    "showHistoryOfWindow:",
+	    "showBookmarks:",
+	    "importBookmarks:",
+	    "showInspectorPanel:",
+	    "showActivity:",
+	    "emptyCache:"
+	);
+	Outlets = (
+	);
+	Super = NSObject;
+    };
+    WBFindController = {
+	Actions = (
+	    "showFindPanel:",
+	    "findNext:",
+	    "findPrevious:",
+	    "enterSelection:"
+	);
+	Outlets = (
+	);
+	Super = NSObject;
+    };
+}

@@ -1,0 +1,62 @@
+{
+    "## Comment" = "Do NOT change this file, Designer maintains it";
+    FirstResponder = {
+	Actions = (
+	    "showBookmarks:",
+	    "showSearchPanel:",
+	    "showHistoryBySite:",
+	    "showActivity:",
+	    "showInspectorPanel:"
+	);
+	Super = NSObject;
+    };
+    WBAddressWell = {
+	Actions = (
+	);
+	Outlets = (
+	    target
+	);
+	Super = NSView;
+    };
+    WBBrowser = {
+	Actions = (
+	    "goBack:",
+	    "goForth:",
+	    "goHome:",
+	    "reload:",
+	    "stopLoad:",
+	    "takeAddress:",
+	    "takeAddressFromWell:",
+	    "selectAddress:",
+	    "newPage:",
+	    "closePage:",
+	    "selectNextPage:",
+	    "selectPreviousPage:",
+	    "makeLarger:",
+	    "makeSmaller:",
+	    "makeNormalSize:",
+	    "viewSource:",
+	    "saveSourceTo:",
+	    "printDocument:",
+	    "addToBookmarks:"
+	);
+	Outlets = (
+	    window,
+	    pagesView,
+	    addressWell,
+	    addressField,
+	    backButton,
+	    forwardButton,
+	    stopButton
+	);
+	Super = NSObject;
+    };
+    WBPageArea = {
+	Actions = (
+	);
+	Outlets = (
+	    target
+	);
+	Super = NSView;
+    };
+}

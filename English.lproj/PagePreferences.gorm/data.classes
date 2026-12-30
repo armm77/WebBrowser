@@ -1,0 +1,60 @@
+{
+    "## Comment" = "Do NOT change this file, Designer maintains it";
+    FirstResponder = {
+	Actions = (
+	);
+	Super = NSObject;
+    };
+    WBPreferencePane = {
+	Actions = (
+	    "valueChanged:",
+	    "takeURLFrom:",
+	    "addShortcut:",
+	    "removeSelectedShortcuts:",
+	    "pickDownloadDirectory:",
+	    "deleteSelectedDomains:",
+	    "deleteAllDomains:",
+	    "addSite:",
+	    "removeSelectedSites:",
+	    "updateFilter:",
+	    "addIdentitySite:",
+	    "removeSelectedIdentitySites:"
+	);
+	Outlets = (
+	    paneView,
+	    homeWell,
+	    homeField,
+	    bookmarksWell,
+	    bookmarksField,
+	    searchWell,
+	    searchField,
+	    showHomeButton,
+	    showBookmarksButton,
+	    newWindowButton,
+	    normalFontView,
+	    fixedPitchFontView,
+	    imagesButton,
+	    autoplayButton,
+	    javaScriptButton,
+	    titlesButton,
+	    linesField,
+	    sourceMatrix,
+	    saveButton,
+	    forgetButton,
+	    daysField,
+	    downloadDirectoryTextField,
+	    askButton,
+	    cookieBrowser,
+	    refuseAllCookiesButton,
+	    refuseForeignCookiesButton,
+	    siteTableView,
+	    hideAdvertisementsButton,
+	    updateButton,
+	    filterStatusTextField,
+	    identityTableView,
+	    identityPopUp,
+	    shortcutTableView
+	);
+	Super = NSObject;
+    };
+}

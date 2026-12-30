@@ -1,0 +1,46 @@
+{
+    "## Comment" = "Do NOT change this file, Designer maintains it";
+    FirstResponder = {
+	Actions = (
+	);
+	Super = NSObject;
+    };
+    WBAddressWell = {
+	Actions = (
+	);
+	Outlets = (
+	    target
+	);
+	Super = NSView;
+    };
+    WBInspector = {
+	Actions = (
+	    "labelEntry:",
+	    "urlEntry:",
+	    "checkAmount:",
+	    "checkPopup:",
+	    "checkNow:",
+	    "unreachableClick:",
+	    "unviewedClick:"
+	);
+	Outlets = (
+	    addressWell,
+	    label,
+	    url,
+	    checkAmount,
+	    checkPopup,
+	    lastChecked,
+	    unreachable,
+	    unviewedChanges,
+	    checkButton
+	);
+	Super = NSObject;
+    };
+    WBInspectorWindow = {
+	Actions = (
+	);
+	Outlets = (
+	);
+	Super = NSWindow;
+    };
+}

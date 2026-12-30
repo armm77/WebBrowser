@@ -1,0 +1,29 @@
+{
+    "## Comment" = "Do NOT change this file, Designer maintains it";
+    FirstResponder = {
+	Actions = (
+	);
+	Super = NSObject;
+    };
+    WBController = {
+	Actions = (
+	    "newWindow:",
+	    "newPrivateWindow:",
+	    "openURLPanel:",
+	    "openFilePanel:",
+	    "openSelectedURL:",
+	    "showInfoPanel:",
+	    "continuePanel:",
+	    "cancelPanel:"
+	);
+	Outlets = (
+	    infoPanel,
+	    versionTextField,
+	    thePanel,
+	    titleField,
+	    messageField,
+	    inputField
+	);
+	Super = NSObject;
+    };
+}

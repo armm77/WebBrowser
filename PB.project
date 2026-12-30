@@ -1,0 +1,45 @@
+{
+    APPCLASS = WBApplication; 
+    FILESTABLE = {
+        CLASSES = (WBEngine.m, WBFindController.m, WBHistory.m, WBPage.m, WBPageArea.m, WBSourceWindow.m, WBAddressWell.m, WBBrowser.m, WBController.m, WBBookmarks.m, WBBookmarksController.m, WBInspector.m, WBHistoryController.m, WBOutlineView.m, WBPreferences.m, WBFilter.m, WBDownloads.m, WBStatusController.m, WBLoginPanel.m); 
+        FRAMEWORKS = (AppKit.framework, Foundation.framework); 
+        H_FILES = (WBFindController.h, WBHistory.h, WBPage.h, WBPageArea.h, WBSourceWindow.h, WBAddressWell.h, WBBrowser.h, WBController.h, WBEngine.h, WBBookmarks.h, WBBookmarksController.h, WBInspector.h, WBHistoryController.h, WBOutlineView.h, WBPreferences.h, WBFilter.h, WBDownloads.h, WBStatusController.h, WBLoginPanel.h); 
+        IMAGES = (Images/AddBookmark.tiff, Images/ArrowLeft.tiff, Images/ArrowRight.tiff, Images/BookmarksPanel.tiff, Images/History.tiff, Images/Home.tiff, Images/Inspector.tiff, Images/Librarian.tiff, Images/WebBrowser.tiff, Images/Print.tiff, Images/Processes.tiff, Images/Stop.0.tiff, Images/URL.tiff, Images/URL_Doc.tiff, Images/URL_Secure.tiff, Images/Undo.tiff, Images/unreachable.tiff, Images/unviewedChanges.tiff, Images/HTMLPreferences.tiff, Images/FontPreferences.tiff, Images/HistoryPreferences.tiff, Images/smallInspector.tiff, Images/CookiePreferences.tiff, Images/DownloadPreferences.tiff, Images/ImagingPreferences.tiff, Images/ShortcutPreferences.tiff); 
+        INTERFACES = (WebBrowser.gorm, BrowserWindow.gorm, FindPanel.gorm, InfoPanel.gorm, PromptPanel.gorm, Bookmarks.gorm, History.gorm, Inspector.gorm, Preferences.gorm, HomePreferences.gorm, FontPreferences.gorm, PagePreferences.gorm, HistoryPreferences.gorm, ShortcutPreferences.gorm, Activity.gorm, FilterPreferences.gorm, CookiePreferences.gorm, DownloadPreferences.gorm, LoginPanel.gorm, IdentityPreferences.gorm); 
+        OTHER_LINKED = (WebBrowser_main.m); 
+        OTHER_RESOURCES = (StartPage.html, Help.html, Advertisements.txt); 
+        OTHER_SOURCES = (GNUmakefile.preamble, GNUmakefile, GNUmakefile.postamble, Engine/engine.c, WebBrowserInfo.plist); 
+    }; 
+    GNUSTEP_BUILDTOOL = gmake; 
+    GNUSTEP_COMPILEROPTIONS = "-fobjc-arc"; 
+    GNUSTEP_MAINNIB = WebBrowser.gorm; 
+    LANGUAGE = English; 
+    LOCALIZABLE_FILES = {
+        Advertisements.txt = Advertisements.txt; 
+        Bookmarks.gorm = Bookmarks.gorm; 
+        BrowserWindow.gorm = BrowserWindow.gorm; 
+        CookiePreferences.gorm = CookiePreferences.gorm; 
+        DownloadPreferences.gorm = DownloadPreferences.gorm; 
+        FilterPreferences.gorm = FilterPreferences.gorm; 
+        FindPanel.gorm = FindPanel.gorm; 
+        FontPreferences.gorm = FontPreferences.gorm; 
+        Help.html = Help.html; 
+        History.gorm = History.gorm; 
+        HistoryPreferences.gorm = HistoryPreferences.gorm; 
+        HomePreferences.gorm = HomePreferences.gorm; 
+        IdentityPreferences.gorm = IdentityPreferences.gorm; 
+        InfoPanel.gorm = InfoPanel.gorm; 
+        Inspector.gorm = Inspector.gorm; 
+        LoginPanel.gorm = LoginPanel.gorm; 
+        PagePreferences.gorm = PagePreferences.gorm; 
+        Preferences.gorm = Preferences.gorm; 
+        Activity.gorm = Activity.gorm; 
+        PromptPanel.gorm = PromptPanel.gorm; 
+        ShortcutPreferences.gorm = ShortcutPreferences.gorm; 
+        StartPage.html = StartPage.html; 
+        WebBrowser.gorm = WebBrowser.gorm; 
+    }; 
+    PROJECTNAME = WebBrowser; 
+    PROJECTTYPE = Application; 
+    PROJECTVERSION = 2.6; 
+}

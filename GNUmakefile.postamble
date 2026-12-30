@@ -1,0 +1,39 @@
+#
+# GNUmakefile.postamble: your rules, read after those of gnustep-make.
+#
+
+# The engine is a program apart: neither GTK nor Qt can share one with AppKit.
+# There are two that do the same, because no one is kept up to date everywhere: Qt WebEngine is in FreeBSD
+# and in Fedora; Debian gives security fixes only to WebKitGTK. To choose: gmake WEBENGINE=qt, or WEBENGINE=webkit.
+ENGINE = WebBrowser.app/Resources/WebBrowserEngine
+WEBKIT_LIBS = webkit2gtk-4.1 x11 gtk+-x11-3.0
+QT_LIBS = Qt6WebEngineWidgets Qt6QuickWidgets Qt6Network xcb
+
+ifeq ($(WEBENGINE),)
+  WEBENGINE := $(if $(wildcard /etc/debian_version),webkit,qt)
+endif
+
+after-all:: $(ENGINE)
+
+# It says which one was made: when it is the other one, it is made again.
+.PHONY: engine-kind
+engine-kind:
+	@mkdir -p obj; echo $(WEBENGINE) | cmp -s - obj/engine.kind || echo $(WEBENGINE) > obj/engine.kind
+
+obj/engine.kind: engine-kind ;
+
+ifeq ($(WEBENGINE),qt)
+$(ENGINE): Engine/engine-qt.cpp obj/engine.kind
+	@pkg-config --exists $(QT_LIBS) || { \
+	  echo "Qt WebEngine is missing. FreeBSD: qt6-webengine. Fedora: qt6-qtwebengine-devel. Debian: qt6-webengine-dev."; \
+	  echo "Or, with the other engine: gmake WEBENGINE=webkit"; \
+	  exit 1; }
+	$(CXX) -std=c++17 -O2 -Wall -fPIC -pthread -o $@ $< $$(pkg-config --cflags --libs $(QT_LIBS)) \
+	  -Wl,-rpath,$$(pkg-config --variable=libdir Qt6WebEngineWidgets)
+else
+$(ENGINE): Engine/engine.c obj/engine.kind
+	@pkg-config --exists $(WEBKIT_LIBS) || { \
+	  echo "WebKitGTK is missing. FreeBSD: webkit2-gtk_41. Fedora: webkit2gtk4.1-devel. Debian: libwebkit2gtk-4.1-dev."; \
+	  exit 1; }
+	$(CC) -O2 -Wall -Wno-deprecated-declarations -o $@ $< $$(pkg-config --cflags --libs $(WEBKIT_LIBS))
+endif

@@ -1,0 +1,9 @@
+#
+# GNUmakefile.preamble: your settings, read before those of gnustep-make.
+#
+
+ADDITIONAL_OBJCFLAGS += -Wall
+
+# An X window for the engine to draw in.
+ADDITIONAL_OBJCFLAGS += $(shell pkg-config --cflags x11)
+ADDITIONAL_GUI_LIBS += $(shell pkg-config --libs x11)

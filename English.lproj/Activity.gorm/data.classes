@@ -1,0 +1,29 @@
+{
+    "## Comment" = "Do NOT change this file, Designer maintains it";
+    FirstResponder = {
+	Actions = (
+	);
+	Super = NSObject;
+    };
+    WBOutlineView = {
+	Actions = (
+	);
+	Outlets = (
+	);
+	Super = NSOutlineView;
+    };
+    WBStatusController = {
+	Actions = (
+	    "stopSelected:"
+	);
+	Outlets = (
+	    activityPanel,
+	    outlineView,
+	    addressField,
+	    statusField,
+	    progressField,
+	    stopButton
+	);
+	Super = NSObject;
+    };
+}
