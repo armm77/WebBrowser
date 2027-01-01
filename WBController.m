@@ -258,8 +258,9 @@ static NSString *WBShortcut(NSString *typed) {
 - (void)showInfoPanel:(id)sender {
     if (!infoPanel) {
         [NSBundle loadNibNamed:@"InfoPanel" owner:self];
-        [versionTextField setStringValue:[NSString stringWithFormat:@"version %@",
-            [[[NSBundle mainBundle] infoDictionary] objectForKey:@"ApplicationRelease"]]];
+        NSDictionary *info = [[NSBundle mainBundle] infoDictionary];
+        [versionTextField setStringValue:[NSString stringWithFormat:@"Release %@", info[@"ApplicationRelease"]]];
+        [copyrightText setStringValue:info[@"Copyright"] ?: @""];
         [infoPanel center];
     }
     [infoPanel makeKeyAndOrderFront:nil];

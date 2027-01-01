@@ -13,7 +13,7 @@
 
 // The application: its menu, its panels and its windows.
 @interface WBController : NSObject {
-    id infoPanel, versionTextField;
+    id infoPanel, versionTextField, copyrightText;
     id thePanel, titleField, messageField, inputField;
 }
 
